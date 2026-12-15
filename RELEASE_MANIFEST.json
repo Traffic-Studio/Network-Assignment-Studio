@@ -1,17 +1,22 @@
 {
   "schemaVersion": 1,
   "product": "Network Assignment Studio",
-  "version": "2.20.1",
-  "releaseTag": "v2.20.1",
-  "releasedAt": "2026-10-07T04:49:04Z",
+  "version": "2.21.0",
+  "releaseTag": "v2.21.0",
+  "releasedAt": "2026-12-15T05:46:51Z",
   "preview": false,
   "sourceRepository": "Traffic-Studio/Network-Assignment-Studio-dev",
-  "sourceCommit": "24125d41545e2dc7e7b4bf94002f74ce58184615",
-  "buildId": "475d4541d177",
-  "releaseToolRevision": "24125d41545e2dc7e7b4bf94002f74ce58184615",
+  "sourceCommit": "9e4e05d9f3a31f38ee891e35dff50a84db38b790",
+  "buildId": "51e4f85953c5",
+  "releaseToolRevision": "9e4e05d9f3a31f38ee891e35dff50a84db38b790",
   "artifact": {
-    "file": "network-assignment-studio-2.20.1.html",
-    "bytes": 3199517,
-    "sha256": "4fd5043c95142c3d764c93b1a204f74afc872a1812ad8d0a6ed36fa23862a615"
+    "file": "network-assignment-studio-2.21.0.html",
+    "bytes": 3287398,
+    "sha256": "0b98bd9acefff52d3ce059d5fb7be3a3df4b7c8e8d6c89f425680406616ba4b2"
+  },
+  "verification": {
+    "workflowPath": ".github/workflows/ci.yml",
+    "runId": 49408187378,
+    "runAttempt": 1
   }
 }

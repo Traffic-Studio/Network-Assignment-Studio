@@ -1,1 +1,1 @@
-4fd5043c95142c3d764c93b1a204f74afc872a1812ad8d0a6ed36fa23862a615  network-assignment-studio-2.20.1.html
+0b98bd9acefff52d3ce059d5fb7be3a3df4b7c8e8d6c89f425680406616ba4b2  network-assignment-studio-2.21.0.html

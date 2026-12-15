@@ -4,7 +4,7 @@ Network Assignment Studio is distributed as a single browser-based HTML applicat
 
 ## Download
 
-Latest release: **2.20.1**. Download **network-assignment-studio-2.20.1.html** from the [release page](https://github.com/Traffic-Studio/Network-Assignment-Studio/releases/tag/v2.20.1).
+Latest release: **2.21.0**. Download **network-assignment-studio-2.21.0.html** from the [release page](https://github.com/Traffic-Studio/Network-Assignment-Studio/releases/tag/v2.21.0).
 
 ## Help and feedback
 
